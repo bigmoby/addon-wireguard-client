@@ -1,4 +1,4 @@
-## What's changed in Wireguard Client App v0.4.2
+## What's changed in Wireguard Client App v0.5.0
 
 ### ⬆️ Dependency updates
 
@@ -8,6 +8,11 @@
 ### 🔒 Home Assistant capability reduction
 
 - Verified that the app works without the `NET_RAW`, `MKNOD`, `AUDIT_WRITE` and `SETFCAP` capabilities that the Supervisor will stop granting by default (see the [Home Assistant announcement](https://contributors.home-assistant.io/blog/2026/11/06/apps-fewer-default-capabilities/)). The tunnel, the `post_up` iptables rules, DNS, `ping` (used by `/test` and failover) and the API all work with only `NET_ADMIN` and `/dev/net/tun`. No configuration change is needed.
+
+### 🤝 Contributing
+
+- New **Using AI tools** policy in `CONTRIBUTING.md`: AI assistants and coding agents are welcome, but the author of a change is fully responsible for it, must test it, and must not add AI signatures (`Co-Authored-By`, session links, "Generated with ...") to commits or pull requests.
+- New pull request template with a short checklist.
 
 ## What's changed in Wireguard Client App v0.4.1
 
