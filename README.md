@@ -94,6 +94,8 @@ use the code or contribute to it.
 We have set up a separate document containing our
 [contribution guidelines](CONTRIBUTING.md).
 
+Using AI tools is welcome, as long as you take full responsibility for your change and leave AI signatures out of commits and pull requests. See [Using AI tools](CONTRIBUTING.md#using-ai-tools).
+
 Thank you for being involved! :heart_eyes:
 
 ## Local Development
