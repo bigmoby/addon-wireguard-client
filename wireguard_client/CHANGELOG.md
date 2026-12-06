@@ -1,3 +1,14 @@
+## What's changed in Wireguard Client App v0.4.2
+
+### ⬆️ Dependency updates
+
+- **Base image**: `hassio-addons/base` 21.0.8 → **21.1.0**, aligned with the official WireGuard app. It brings Alpine **3.24.4**, OpenSSL **3.5.9**, musl 1.2.6-r3, curl 8.23.0, tzdata 2026f and bashio **0.20.0**.
+- WireGuard tools, iptables, openresolv and socat are unchanged.
+
+### 🔒 Home Assistant capability reduction
+
+- Verified that the app works without the `NET_RAW`, `MKNOD`, `AUDIT_WRITE` and `SETFCAP` capabilities that the Supervisor will stop granting by default (see the [Home Assistant announcement](https://contributors.home-assistant.io/blog/2026/11/06/apps-fewer-default-capabilities/)). The tunnel, the `post_up` iptables rules, DNS, `ping` (used by `/test` and failover) and the API all work with only `NET_ADMIN` and `/dev/net/tun`. No configuration change is needed.
+
 ## What's changed in Wireguard Client App v0.4.1
 
 ### 🐛 Bug Fixes
