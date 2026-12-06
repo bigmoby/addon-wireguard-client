@@ -125,11 +125,16 @@ rest:
       - name: "WireGuard Healthy"
         value_template: "{{ value_json.result == 'success' }}"
         device_class: "connectivity"
+    sensor:
+      - name: "WireGuard Test"
+        value_template: "{{ value_json.result }}"
         json_attributes:
           - message
           - ping
           - ping_target
 ```
+
+Both entities share a single request. `binary_sensor` does not support `json_attributes` in the RESTful integration, so the details (`message`, `ping`, `ping_target`) are exposed as attributes of the `sensor.wireguard_test` entity.
 
 ## 🏠 Home Assistant Integration
 
